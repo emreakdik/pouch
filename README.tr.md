@@ -30,10 +30,16 @@ Uygulama zaten kuruluysa düğmede dosyaya göre **Güncelle**, **Yeniden kur** 
 ## Kurulum
 
 ```sh
-git clone https://github.com/emreakdik/pouch.git
-cd pouch
-./install.sh
+curl -fsSL https://raw.githubusercontent.com/emreakdik/pouch/main/install.sh | sh
 ```
+
+wget ile:
+
+```sh
+wget -qO- https://raw.githubusercontent.com/emreakdik/pouch/main/install.sh | sh
+```
+
+Güncellemek için aynı komutu yeniden çalıştır.
 
 Pouch'u yalnızca senin kullanıcına kurar ve bu dosyaların varsayılan uygulaması yapar. Root gerekmez; `.deb` kurarken apt parolanı sorar.
 

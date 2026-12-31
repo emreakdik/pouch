@@ -30,10 +30,16 @@ If the app is already installed, the button says **Update**, **Reinstall** or **
 ## Install
 
 ```sh
-git clone https://github.com/emreakdik/pouch.git
-cd pouch
-./install.sh
+curl -fsSL https://raw.githubusercontent.com/emreakdik/pouch/main/install.sh | sh
 ```
+
+Or with wget:
+
+```sh
+wget -qO- https://raw.githubusercontent.com/emreakdik/pouch/main/install.sh | sh
+```
+
+Run the same command again to update.
 
 This installs Pouch for your user only and makes it the default app for these files. No root needed; apt asks for your password when you install a `.deb`.
 

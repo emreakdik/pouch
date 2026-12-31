@@ -30,10 +30,16 @@
 ## 安装
 
 ```sh
-git clone https://github.com/emreakdik/pouch.git
-cd pouch
-./install.sh
+curl -fsSL https://raw.githubusercontent.com/emreakdik/pouch/main/install.sh | sh
 ```
+
+或使用 wget：
+
+```sh
+wget -qO- https://raw.githubusercontent.com/emreakdik/pouch/main/install.sh | sh
+```
+
+再次运行同一命令即可更新。
 
 Pouch 只为当前用户安装，并成为这些文件的默认打开方式。无需 root 权限；安装 `.deb` 时 apt 会要求输入密码。
 

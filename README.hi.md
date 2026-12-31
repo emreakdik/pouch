@@ -30,10 +30,16 @@
 ## इंस्टॉलेशन
 
 ```sh
-git clone https://github.com/emreakdik/pouch.git
-cd pouch
-./install.sh
+curl -fsSL https://raw.githubusercontent.com/emreakdik/pouch/main/install.sh | sh
 ```
+
+या wget से:
+
+```sh
+wget -qO- https://raw.githubusercontent.com/emreakdik/pouch/main/install.sh | sh
+```
+
+अपडेट करने के लिए वही कमांड दोबारा चलाएँ।
 
 Pouch केवल आपके उपयोगकर्ता के लिए इंस्टॉल होता है और इन फ़ाइलों का डिफ़ॉल्ट ऐप बन जाता है। root की ज़रूरत नहीं है; `.deb` इंस्टॉल करते समय apt आपका पासवर्ड पूछता है।
 
